@@ -1,0 +1,27 @@
+# Node / Next
+node_modules/
+.next/
+dist/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Hardhat / Ignition / artifacts
+artifacts/
+cache/
+ignition/deployments/
+typechain/
+coverage/
+coverage.json
+
+# OS
+.DS_Store
+Thumbs.db
+
