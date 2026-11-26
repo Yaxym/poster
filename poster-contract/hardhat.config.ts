@@ -5,7 +5,7 @@ export default defineConfig({
 
     verify: {
         etherscan: {
-            apiKey: "IGEUX3M4KCNVNG3BUWY5DSVUXSFPPVBEG9",
+            apiKey: configVariable("ETHERSCAN_API_KEY"),
         },
     },
     plugins: [hardhatToolboxViemPlugin],
@@ -37,9 +37,7 @@ export default defineConfig({
     sepolia: {
         type: "http",
         url: "https://ethereum-sepolia-rpc.publicnode.com",
-        accounts: [
-            "d4d5f416b6ac7c058697a8741b2926b984f48eb9da964effcf5f1f391cca9da0",
-        ],
+        accounts: [configVariable("SEPOLIA_PRIVATE_KEY")],
         chainId: 11155111,
         timeout: 200000,
 
